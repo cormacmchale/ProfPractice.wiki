@@ -1,5 +1,3 @@
-How to Create a Sidebar Menu.
-
 1.	Create an array variable which lists 4 objects in <b>app.component.ts</b>
 	
 	 public appMenu = [
