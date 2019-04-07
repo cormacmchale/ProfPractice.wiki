@@ -9,7 +9,7 @@
 	  ]
   ```
 2.	in app.component.html
-```javascript
+      ```javascript
 	<ion-app>
 	  <ion-split-pane>  split-pane displays two components, either side by side or one on top of the othe
 	    <ion-menu type="overlay"> "backdrop" effect
