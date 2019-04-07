@@ -1,5 +1,5 @@
 1.	Create an array variable which lists 4 objects in <b>app.component.ts</b>
-	
+	```javascript
 	 public appMenu = [
 	    { title: "Home", url: '/home', icon: 'home', pathMatch: 'full' },
 	    { title: "Plan a Journey", url: '/journey-planner', icon: 'add', pathMatch: 'full' },
@@ -7,7 +7,7 @@
 	    { title: "Login/Register", url: '/login', icon: 'happy', pathMatch: 'full' },
 	    { title: "Manage Journies", url: '/database', icon: 'trash', pathMatch: 'full' }
 	  ]
-  
+  ```
 2.	in app.component.html
 	<ion-app>
 	  <ion-split-pane>  split-pane displays two components, either side by side or one on top of the othe
