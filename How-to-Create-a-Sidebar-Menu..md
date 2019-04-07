@@ -9,7 +9,7 @@
 	  ]
   ```
 2.	in app.component.html
-      ```javascript
+      
 	<ion-app>
 	  <ion-split-pane>  split-pane displays two components, either side by side or one on top of the othe
 	    <ion-menu type="overlay"> "backdrop" effect
@@ -37,7 +37,7 @@
 </ion-app>
   ```
 3.	As when the application starts it automatically goes to home page, as it can be seen from app-routing.module.ts
-	home.page.html
+	the following code needs to be added to home.page.html
 ```javascript
 	<ion-header>
 	  <ion-toolbar>
