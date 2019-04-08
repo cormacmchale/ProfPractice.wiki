@@ -2,3 +2,9 @@ In order to register user needs to enter a valid email and a valid password (Pas
 In order to login a registered email and corresponding password has to be entered.
 
 ![](https://github.com/cormacmchale/ProfPractice/blob/master/registerlogin.PNG)
+
+If email and password matches the ones in the database (registered ones) a success message is displayed.
+![](https://github.com/cormacmchale/ProfPractice/blob/master/loginsuccess.PNG)
+
+If email and password don't match the ones saved in the database an error message is displayed
+![](https://github.com/cormacmchale/ProfPractice/blob/master/wrongpasswordusername.PNG)
