@@ -8,3 +8,6 @@ If email and password matches the ones in the database (registered ones) a succe
 
 If email and password don't match the ones saved in the database an error message is displayed
 ![](https://github.com/cormacmchale/ProfPractice/blob/master/wrongpasswordusername.PNG)
+
+See link for the corresponding issue:
+https://github.com/cormacmchale/ProfPractice/issues/6
