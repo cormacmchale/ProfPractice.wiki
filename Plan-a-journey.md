@@ -6,7 +6,7 @@ Click on the red marker(that will be the target destination), drag it to the des
 Click "add this journey" in the top right of the app.
 A successful pop up message will appear as soon as the journey is added.
 
-![](https://github.com/cormacmchale/ProfPractice/blob/master/journeyadded.PNG)
+![](https://github.com/cormacmchale/ProfPractice/blob/master/WikiImages/journeyadded.PNG)
 
 Follow the link to see the issues corresponding to this page.
 https://github.com/cormacmchale/ProfPractice/issues/8
